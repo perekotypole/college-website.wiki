@@ -1,1 +1,2 @@
-Welcome to the college wiki!
+## Modules
+[Structure](https://github.com/crystud/project/wiki/Structure)
