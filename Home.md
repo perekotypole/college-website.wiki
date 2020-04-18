@@ -1,2 +1,2 @@
 ## Modules
-[Structure](https://github.com/crystud/project/wiki/Structure)
+[Structure](https://github.com/perekotypole/college/wiki/Structure)
