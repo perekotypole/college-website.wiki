@@ -4,7 +4,10 @@
 | ------------ |
 | */structure* |
 
-[department](#commission)
+- [**Department**](#department)
+- [**Commission**](#commission)
+- [**Teacher**](#teacher)
+- [**Specialty**](#specialty)
 
 ##  **Department**
 
@@ -69,7 +72,7 @@
   "name": "String",
   "description": "String",
   "leader": "ObjectId",
-  "specialties": ["ObjectId"],
+  "members": ["ObjectId"],
 }
 ```
 ```json
@@ -93,5 +96,108 @@
 {
   "finded": "Boolean",
   "commissions": ["Object"],
+}
+```
+
+##  **Teacher**
+
+### Routes
+| name | route | type |
+| ------------ | ------------ | ------------ |
+| Get teacher| */teacher* | POST |
+| Get teachers| */teacher* | POST |
+| Create teacher| */teacher/create* | POST |
+
+### JSON Schema
+
+#### Create teacher
+```json
+#Request
+{
+  "name": "String",
+  "work": ["String"],
+  "administration": "Boolean",
+  "commission": "ObjectId",
+  "contacts": "Map",
+  "achievement": ["String"],
+  "image": "ObjectId",
+}
+```
+```json
+#Response
+{
+  "created": "Boolean",
+  "teacher": "Object",
+}
+```
+#### Get teacher
+```json
+#Response
+{
+  "finded": "Boolean",
+  "teacher": "Object",
+}
+```
+#### Get teachers
+```json
+#Response
+{
+  "finded": "Boolean",
+  "teachers": ["Object"],
+}
+```
+
+##  **Specialty**
+
+### Routes
+| name | route | type |
+| ------------ | ------------ | ------------ |
+| Get specialty| */specialty* | POST |
+| Get specialties| */specialties* | POST |
+| Create specialty| */specialty/create* | POST |
+
+### JSON Schema
+
+#### Create specialty
+```json
+#Request
+{
+  "code": "String",
+  "name": "String",
+  "department": "ObjectId",
+  "qualification": "String",
+  "terms": {
+    "full": "Number",
+    "basic": "Number",
+  },
+  "forms": {
+    "fulltime": "Boolean",
+    "external": "Boolean",
+  },
+  "professions": ["String"],
+  "description": "String",
+}
+```
+```json
+#Response
+{
+  "created": "Boolean",
+  "specialty": "Object",
+}
+```
+#### Get specialty
+```json
+#Response
+{
+  "finded": "Boolean",
+  "specialty": "Object",
+}
+```
+#### Get specialties
+```json
+#Response
+{
+  "finded": "Boolean",
+  "specialties": ["Object"],
 }
 ```
