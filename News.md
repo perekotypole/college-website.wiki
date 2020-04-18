@@ -18,6 +18,23 @@
 | Get news by tags | */byTags* | POST |
 | Create news| */create* | POST |
 
+### Object
+```
+{
+  "_id": "ObjectId",
+  "title": "String",
+  "mainImage": "ObjectId",
+  "description": "String",
+  "tagList": ["ObjectId"],
+  "publicationDate": "Date",
+  "eventDate": "Date",
+  "page": "String",
+  "imageList": ["ObjectId"],
+  "documentList": ["ObjectId"],
+  "notification": "Boolean",
+}
+```
+
 ### JSON Schema
 
 #### Get one news
@@ -100,6 +117,14 @@
 | Get tag | */tag* | POST |
 | Get tags | */tags* | POST |
 | Create tag | */tag/create* | POST |
+
+### Object
+```
+{
+  "_id": "ObjectId",
+  "name": "String",
+}
+```
 
 ### JSON Schema
 
