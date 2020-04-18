@@ -18,6 +18,18 @@
 | Get departments | */departments* | POST |
 | Create department | */department/create* | POST |
 
+
+### Object
+```
+{
+  "_id": "ObjectId",
+  "name": "String",
+  "description": "String",
+  "leader": "ObjectId",
+  "specialties": ["ObjectId"],
+}
+```
+
 ### JSON Schema
 
 #### Create department
@@ -69,6 +81,17 @@
 | Get commissions| */commissions* | POST |
 | Create commission| */commission/create* | POST |
 
+### Object
+```
+{
+  "_id": "ObjectId",
+  "name": "String",
+  "description": "String",
+  "leader": "ObjectId",
+  "members": ["ObjectId"],
+}
+```
+
 ### JSON Schema
 
 #### Create commission
@@ -119,6 +142,20 @@
 | Get teacher| */teacher* | POST |
 | Get teachers| */teacher* | POST |
 | Create teacher| */teacher/create* | POST |
+
+### Object
+```
+{
+  "_id": "ObjectId",
+  "name": "String",
+  "work": ["String"],
+  "administration": "Boolean",
+  "commission": "ObjectId",
+  "contacts": "Map",
+  "achievement": ["String"],
+  "image": "ObjectId",
+}
+```
 
 ### JSON Schema
 
@@ -173,6 +210,27 @@
 | Get specialty| */specialty* | POST |
 | Get specialties| */specialties* | POST |
 | Create specialty| */specialty/create* | POST |
+
+### Object
+```
+{
+  "_id": "ObjectId",
+  "code": "String",
+  "name": "String",
+  "department": "ObjectId",
+  "qualification": "String",
+  "terms": {
+    "full": "Number",
+    "basic": "Number",
+  },
+  "forms": {
+    "fulltime": "Boolean",
+    "external": "Boolean",
+  },
+  "professions": ["String"],
+  "description": "String",
+}
+```
 
 ### JSON Schema
 
