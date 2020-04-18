@@ -4,7 +4,7 @@
 | ------------ |
 | */structure* |
 
-[department](github.com/perekotypole/college/wiki/Structure/#commission)
+[department](#commission)
 
 ##  **Department**
 
