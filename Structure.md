@@ -39,6 +39,12 @@
 ```
 #### Get department
 ```json
+#Request
+{
+  "id": "String",
+}
+```
+```json
 #Response
 {
   "finded": "Boolean",
@@ -83,6 +89,12 @@
 }
 ```
 #### Get commission
+```json
+#Request
+{
+  "id": "String",
+}
+```
 ```json
 #Response
 {
@@ -131,6 +143,12 @@
 }
 ```
 #### Get teacher
+```json
+#Request
+{
+  "id": "String",
+}
+```
 ```json
 #Response
 {
@@ -186,6 +204,12 @@
 }
 ```
 #### Get specialty
+```json
+#Request
+{
+  "id": "String",
+}
+```
 ```json
 #Response
 {
