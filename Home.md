@@ -1,6 +1,6 @@
 # College website
 
-**BACKEND**
+## **BACKEND**
 1. Clone
 `git clone https://github.com/perekotypole/college`
 
@@ -21,12 +21,12 @@ Run one of these commands in backend folder
 `yarn run build` or `npm run build`
 
 
-## Modules
+### Modules
 - ### [Structure](https://github.com/perekotypole/college/wiki/Structure)
 - ### [News](https://github.com/perekotypole/college/wiki/News)
 
 
-**FRONTEND**
+## **FRONTEND**
 
 1. Change directory into frontend
 `cd frontend`
