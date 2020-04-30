@@ -21,6 +21,11 @@ Run one of these commands in backend folder
 `yarn run build` or `npm run build`
 
 
+## Modules
+- ### [Structure](https://github.com/perekotypole/college/wiki/Structure)
+- ### [News](https://github.com/perekotypole/college/wiki/News)
+
+
 **FRONTEND**
 
 1. Change directory into frontend
@@ -36,7 +41,3 @@ Run one of these commands in backend folder
 
 Run one of these commands in frontend folder
 `yarn run build` or `npm run build`
-
-## Modules
-- ### [Structure](https://github.com/perekotypole/college/wiki/Structure)
-- ### [News](https://github.com/perekotypole/college/wiki/News)
