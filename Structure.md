@@ -11,14 +11,6 @@
 
 ##  **Department**
 
-### Routes
-| name | route | type |
-| ------------ | ------------ | ------------ |
-| Get department | */department* | POST |
-| Get departments | */departments* | POST |
-| Create department | */department/create* | POST |
-
-
 ### Object
 ```
 {
@@ -27,60 +19,11 @@
   "description": "String",
   "leader": "ObjectId",
   "specialties": ["ObjectId"],
-}
-```
-
-### JSON Schema
-
-#### Create department
-```json
-#Request
-{
-  "name": "String",
-  "description": "String",
-  "leader": "ObjectId",
-  "specialties": ["ObjectId"],
-}
-```
-```json
-#Response
-{
-  "created": "Boolean",
-  "department": "Object",
-}
-```
-#### Get department
-```json
-#Request
-{
-  "id": "String",
-}
-```
-```json
-#Response
-{
-  "finded": "Boolean",
-  "department": "Object",
-}
-```
-#### Get departments
-```json
-#Response
-{
-  "finded": "Boolean",
-  "departments": ["Object"],
 }
 ```
 
 ##  **Commission**
 
-### Routes
-| name | route | type |
-| ------------ | ------------ | ------------ |
-| Get commission| */commission* | POST |
-| Get commissions| */commissions* | POST |
-| Create commission| */commission/create* | POST |
-
 ### Object
 ```
 {
@@ -92,39 +35,13 @@
 }
 ```
 
-### JSON Schema
+### Routes
+| name | route | type |
+| ------------ | ------------ | ------------ |
+| Get commissions| */commissions* | POST |
 
-#### Create commission
-```json
-#Request
-{
-  "name": "String",
-  "description": "String",
-  "leader": "ObjectId",
-  "members": ["ObjectId"],
-}
-```
-```json
-#Response
-{
-  "created": "Boolean",
-  "commission": "Object",
-}
-```
-#### Get commission
-```json
-#Request
-{
-  "id": "String",
-}
-```
-```json
-#Response
-{
-  "finded": "Boolean",
-  "commission": "Object",
-}
-```
+### Queries
+
 #### Get commissions
 ```json
 #Response
@@ -136,13 +53,6 @@
 
 ##  **Teacher**
 
-### Routes
-| name | route | type |
-| ------------ | ------------ | ------------ |
-| Get teacher| */teacher* | POST |
-| Get teachers| */teacher* | POST |
-| Create teacher| */teacher/create* | POST |
-
 ### Object
 ```
 {
@@ -151,47 +61,22 @@
   "work": ["String"],
   "administration": "Boolean",
   "commission": "ObjectId",
-  "contacts": "Map",
+  "contacts": {
+    "phone": "String",
+    "email": "String"
+  },
   "achievement": ["String"],
-  "image": "ObjectId",
+  "photo": "ObjectId",
 }
 ```
 
-### JSON Schema
+### Routes
+| name | route | type |
+| ------------ | ------------ | ------------ |
+| Get administration | */admins* | POST |
 
-#### Create teacher
-```json
-#Request
-{
-  "name": "String",
-  "work": ["String"],
-  "administration": "Boolean",
-  "commission": "ObjectId",
-  "contacts": "Map",
-  "achievement": ["String"],
-  "image": "ObjectId",
-}
-```
-```json
-#Response
-{
-  "created": "Boolean",
-  "teacher": "Object",
-}
-```
-#### Get teacher
-```json
-#Request
-{
-  "id": "String",
-}
-```
-```json
-#Response
-{
-  "finded": "Boolean",
-  "teacher": "Object",
-}
+### Queries
+
 ```
 #### Get teachers
 ```json
@@ -204,13 +89,6 @@
 
 ##  **Specialty**
 
-### Routes
-| name | route | type |
-| ------------ | ------------ | ------------ |
-| Get specialty| */specialty* | POST |
-| Get specialties| */specialties* | POST |
-| Create specialty| */specialty/create* | POST |
-
 ### Object
 ```
 {
@@ -232,54 +110,24 @@
 }
 ```
 
-### JSON Schema
+### Routes
+| name | route | type |
+| ------------ | ------------ | ------------ |
+| Get specialties| */specialties* | POST |
 
-#### Create specialty
-```json
-#Request
-{
-  "code": "String",
-  "name": "String",
-  "department": "ObjectId",
-  "qualification": "String",
-  "terms": {
-    "full": "Number",
-    "basic": "Number",
-  },
-  "forms": {
-    "fulltime": "Boolean",
-    "external": "Boolean",
-  },
-  "professions": ["String"],
-  "description": "String",
-}
-```
-```json
-#Response
-{
-  "created": "Boolean",
-  "specialty": "Object",
-}
-```
-#### Get specialty
-```json
-#Request
-{
-  "id": "String",
-}
-```
-```json
-#Response
-{
-  "finded": "Boolean",
-  "specialty": "Object",
-}
-```
+### Queries
+
 #### Get specialties
 ```json
 #Response
 {
   "finded": "Boolean",
-  "specialties": ["Object"],
+  "departments": [
+    {
+      "name": "String",
+      "leader": "Object",
+      "specialties": ["Object"]
+    }
+  ],
 }
 ```
