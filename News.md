@@ -9,15 +9,6 @@
 
 ##  **News**
 
-### Routes
-| name | route | type |
-| ------------ | ------------ | ------------ |
-| Get one news | */* | POST |
-| Get full news list | */list* | POST |
-| Get events | */events* | POST |
-| Get news by tags | */byTags* | POST |
-| Create news| */create* | POST |
-
 ### Object
 ```
 {
@@ -35,7 +26,17 @@
 }
 ```
 
-### JSON Schema
+### Routes
+| name | route | type |
+| ------------ | ------------ | ------------ |
+| Get one news | */get* | POST |
+| Get full news list | */list* | POST |
+| Get events | */events* | POST |
+| Get news for slider | */slider* | POST |
+| Get news by tag | */byTag* | POST |
+| Get news by optional tags | */events* | POST |
+
+### Queries
 
 #### Get one news
 ```json
@@ -57,7 +58,7 @@
 #Response
 {
   "finded": "Boolean",
-  "news": "Object",
+  "news": ["Object"],
 }
 ```
 
@@ -66,11 +67,35 @@
 #Response
 {
   "finded": "Boolean",
-  "news": "Object",
+  "news": ["Object"],
 }
 ```
 
-#### Get news by tags
+#### Get news for slider
+```json
+#Response
+{
+  "finded": "Boolean",
+  "news": ["Object"],
+}
+```
+
+#### Get news by tag
+```json
+#Request
+{
+  "tag": "String",
+}
+```
+```json
+#Response
+{
+  "finded": "Boolean",
+  "news": ["Object"],
+}
+```
+
+#### Get news by optional tags
 ```json
 #Request
 {
@@ -85,38 +110,8 @@
 }
 ```
 
-#### Create news
-```json
-#Request
-{
-  "title": "String",
-  "mainImage": "ObjectId",
-  "description": "String",
-  "tagList": ["ObjectId"],
-  "publicationDate": "Date",
-  "eventDate": "Date",
-  "page": "String",
-  "imageList": ["ObjectId"],
-  "documentList": ["ObjectId"],
-  "notification": "Boolean",
-}
-```
-```json
-#Response
-{
-  "created": "Boolean",
-  "news": "Object",
-}
-```
 
 ##  **Tag**
-
-### Routes
-| name | route | type |
-| ------------ | ------------ | ------------ |
-| Get tag | */tag* | POST |
-| Get tags | */tags* | POST |
-| Create tag | */tag/create* | POST |
 
 ### Object
 ```
@@ -126,36 +121,13 @@
 }
 ```
 
-### JSON Schema
+### Routes
+| name | route | type |
+| ------------ | ------------ | ------------ |
+| Get tags | */tags* | POST |
 
-#### Create tag
-```json
-#Request
-{
-  "name": "String",
-}
-```
-```json
-#Response
-{
-  "created": "Boolean",
-  "tag": "Object",
-}
-```
-#### Get tag
-```json
-#Request
-{
-  "id": "String",
-}
-```
-```json
-#Response
-{
-  "finded": "Boolean",
-  "tag": "Object",
-}
-```
+### Queries
+
 #### Get tags
 ```json
 #Response
